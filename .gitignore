@@ -1,0 +1,40 @@
+# Binaries / build artifacts
+bin/
+ephemd
+ephemctl
+*.exe
+*.test
+*.out
+*.coverprofile
+coverage.*
+
+# Secrets, SSH keys & certificates
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+id_ed25519
+id_ed25519.pub
+id_ed25519-cert.pub
+id_rsa
+id_rsa.pub
+id_rsa-cert.pub
+.env
+.env.*
+!.env.example
+
+# Logs & local runtime files
+audit.log
+*.log
+/tmp/
+
+# Editors & OS junk
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+.idea/
+.vscode/

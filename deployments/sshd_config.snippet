@@ -1,0 +1,5 @@
+# Довіряємо CA, яким ephemd підписує користувацькі сертифікати
+TrustedUserCAKeys /etc/ssh/ephem_user_ca.pub
+
+# Опційно: жорстко прив'язати дозволені principals до локального користувача
+AuthorizedPrincipalsFile /etc/ssh/auth_principals/%u
